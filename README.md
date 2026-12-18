@@ -1,10 +1,10 @@
 ## Hi, I'm nabomhalang
 
-Infrastructure & full-stack developer at Shinhan Bank, Seoul.
+DevOps engineer at Shinhan Bank, Seoul — development, security and infrastructure.
 
+- **Development** — full-stack with TypeScript, Next.js, NestJS
 - **Security** — system & web hacking, reverse engineering, CTF
-- **Full-stack** — TypeScript, Next.js, NestJS
-- **Homelab** — a Proxmox server running my own services (blog, SSO, monitoring)
+- **Infrastructure** — Linux, Docker, nginx; a Proxmox homelab running my own services (blog, SSO, monitoring)
 
 ### Stack
 
