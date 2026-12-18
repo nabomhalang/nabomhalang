@@ -9,19 +9,19 @@ DevOps engineer at Shinhan Bank, Seoul — development, security and infrastruct
 ### Stack
 
 **Languages**<br>
-<img src="https://skillicons.dev/icons?i=ts,js,py,c,cpp,cs,bash" alt="TypeScript, JavaScript, Python, C, C++, C#, Bash" />
+<img height="36" src="https://skillicons.dev/icons?i=ts,js,py,c,cpp,cs,bash" alt="TypeScript, JavaScript, Python, C, C++, C#, Bash" />
 
 **Web**<br>
-<img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,vite,nodejs,nestjs,prisma,fastapi" alt="React, Next.js, Tailwind CSS, Vite, Node.js, NestJS, Prisma, FastAPI" />
+<img height="36" src="https://skillicons.dev/icons?i=react,nextjs,tailwind,vite,nodejs,nestjs,fastapi" alt="React, Next.js, Tailwind CSS, Vite, Node.js, NestJS, FastAPI" />
 
 **Infra**<br>
-<img src="https://skillicons.dev/icons?i=linux,debian,ubuntu,docker,nginx,cloudflare,git" alt="Linux, Debian, Ubuntu, Docker, nginx, Cloudflare, Git" />
+<img height="36" src="https://skillicons.dev/icons?i=linux,debian,ubuntu,docker,nginx,cloudflare,git" alt="Linux, Debian, Ubuntu, Docker, nginx, Cloudflare, Git" />
 
 **Data & Cloud**<br>
-<img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,aws,gcp" alt="MySQL / MariaDB, PostgreSQL, MongoDB, AWS, Google Cloud" />
+<img height="36" src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,prisma,aws,gcp" alt="MySQL / MariaDB, PostgreSQL, MongoDB, Prisma, AWS, Google Cloud" />
 
 **Security & Tools**<br>
-<img src="https://skillicons.dev/icons?i=kali,pytorch,vscode,vim" alt="Kali Linux, PyTorch, VS Code, Vim" />
+<img height="36" src="https://skillicons.dev/icons?i=kali,pytorch,vscode,vim" alt="Kali Linux, PyTorch, VS Code, Vim" />
 
 ### Writing
 
